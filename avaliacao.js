@@ -78,4 +78,24 @@ const catalogoProdutos = [
     emEstoque: true
   }
 ];
-//----- SEU CÓDIGO COMEÇA AQUI EMBAIXO -----
+
+/* 1. Listar Produtos por Categoria (Funções, .filter)
+Crie uma função chamada listarPorCategoria(categoriaDesejada) que recebe um nome de categoria (string) como parâmetro.
+A função deve usar .filter() para criar um novo array contendo apenas os produtos da categoria desejada.
+Imprima no console o array de produtos filtrados. 
+* 
+*/
+/** @param {string} categoriaDesejada **/
+
+
+function listarPorCategoria(categoriaDesejada){
+
+    const produtosFiltrados = catalogoProdutos.filter((produto) => {
+        return produto.categoria === categoriaDesejada;
+    });
+
+    console.log(produtosFiltrados);
+
+}
+
+listarPorCategoria('Acessórios');
