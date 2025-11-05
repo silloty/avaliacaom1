@@ -150,4 +150,24 @@ function listarProdutosEmEstoque(){
     console.log(produtosFormatados);
 }
 
-listarProdutosEmEstoque();
+//listarProdutosEmEstoque();
+
+/*Calcular Valor Total do Estoque por Categoria (.filter, .reduce)
+Crie uma função chamada calcularValorEstoquePorCategoria(categoriaDesejada).
+A função deve:
+Filtrar os produtos pela categoria desejada E que estejam em estoque.
+Usar .reduce() para somar o preco de todos os produtos filtrados.
+Imprima no console uma frase como: "O valor total em estoque da categoria 'Acessórios' é de R$ XXX.XX". */
+
+function calcularValorEstoquePorCategoria (categoriaDesejada){
+
+    const valorEstoque = catalogoProdutos.filter((produto)=>{
+        return produto.categoria === categoriaDesejada && produto.emEstoque === true;
+    }).reduce((soma,produto) => {
+        return soma + produto.preco;
+    },0);
+
+    console.log (`O valor total em estoque da categoria '${categoriaDesejada}' é de R$ ${valorEstoque}".`);
+}
+
+//calcularValorEstoquePorCategoria('Papelaria');
