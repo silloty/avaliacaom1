@@ -130,4 +130,24 @@ function encontrarPorId(idDesejado){
     }
 }
 
-encontrarPorId(11);
+//encontrarPorId(11);
+
+/*3. Listar Produtos em Estoque (.filter, .map)
+Crie uma função chamada listarProdutosEmEstoque().
+A função deve, em uma única "corrente" (encadeamento de métodos):
+Filtrar apenas os produtos que estão em estoque (emEstoque: true).
+Mapear o resultado para criar um novo array de strings formatadas, no seguinte formato: "Nome do Produto - R$ PREÇO".
+Imprima o novo array de strings no console.*/
+
+function listarProdutosEmEstoque(){
+
+    const produtosFormatados = catalogoProdutos.filter((produto) => {
+        return produto.emEstoque===true;
+    }).map((produto) => {
+        return `${produto.nome} - R$ ${produto.preco}`;   
+    });
+
+    console.log(produtosFormatados);
+}
+
+listarProdutosEmEstoque();
