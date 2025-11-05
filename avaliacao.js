@@ -98,4 +98,36 @@ function listarPorCategoria(categoriaDesejada){
 
 }
 
-listarPorCategoria('Acessórios');
+//listarPorCategoria('Acessórios');
+
+
+/*
+2. Encontrar Produto por ID (Funções, .find, try...catch)
+Crie uma função chamada encontrarPorId(idDesejado) que recebe um número (id) como parâmetro.
+Use try...catch. Dentro do try:
+Use .find() para buscar o produto.
+Se o produto não for encontrado (undefined), você deve lançar (throw) um new Error("Produto não encontrado.").
+Se for encontrado, imprima o objeto do produto no console.
+No bloco catch, capture o erro e imprima a mensagem de erro (ex: Erro: Produto não encontrado.). */
+
+function encontrarPorId(idDesejado){
+
+    try {
+
+        const produtoEncontrado = catalogoProdutos.find((produto) =>{
+            return produto.id === idDesejado;
+        });
+    
+        if(produtoEncontrado){
+            console.log("Produto Encontrado", produtoEncontrado);
+        }else{
+            throw new Error("Produto não Encontrado");
+        }
+    
+    
+    }catch (erro) {
+        console.log(`Erro:  ${erro.message}`);
+    }
+}
+
+encontrarPorId(11);
