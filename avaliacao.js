@@ -171,3 +171,33 @@ function calcularValorEstoquePorCategoria (categoriaDesejada){
 }
 
 //calcularValorEstoquePorCategoria('Papelaria');
+
+/*Gerar Relatório de Categorias (.map, .reduce)
+Crie uma função gerarRelatorioCategorias().
+Crie um array de categorias únicas. Use .map() nesse array para retornar um novo array de objetos no formato: { categoria: 'NomeDaCategoria', quantidadeTotal: XX }.
+Dica: Primeiro, crie um array com os nomes de todas as categorias únicas (sem repetição).
+*/
+
+function gerarRelatorioCategorias(){
+
+    
+    const categoriasUnicas = [];
+
+    for (const produto of catalogoProdutos){
+        const categoriaExistente = categoriasUnicas.find((categoria)=>{
+            return categoria === produto.categoria;
+        });
+
+        if (!categoriaExistente){
+            categoriasUnicas.push(produto.categoria);
+        }
+    }
+
+    //RETORNANDO ARRAY DE CATEGORIAS UNCAS
+
+
+
+}
+
+
+
