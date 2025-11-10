@@ -11,7 +11,7 @@ const catalogoProdutos = [
     id: 2,
     nome: "Mouse Logitech G203",
     categoria: "Acessórios",
-    preco: 149.90,
+    preco: 199.90,
     emEstoque: true
   },
   {
