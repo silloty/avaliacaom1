@@ -4,7 +4,7 @@ const catalogoProdutos = [
     id: 1,
     nome: "Laptop Gamer Nitro 5",
     categoria: "Eletrônicos",
-    preco: 5500.00,
+    preco: 5000.00,
     emEstoque: true
   },
   {
