@@ -193,11 +193,26 @@ function gerarRelatorioCategorias(){
         }
     }
 
-    //RETORNANDO ARRAY DE CATEGORIAS UNCAS
+    const relatorio = categoriasUnicas.map((categoria) => {
+      const quantidade = catalogoProdutos.reduce ((contador, produto)=>{
+        if (produto.categoria === categoria){
+          return contador + 1;
+        }else{
+         return contador;
+        }
+      },0);   
 
+    return {
+      categoria: categoria,
+      quantidadeTotal: quantidade
+    };
+  });
 
+  console.log (relatorio);
 
 }
 
+
+gerarRelatorioCategorias();
 
 
